@@ -18,10 +18,10 @@
     },
     "assets": {
       "host01": [
-        { "file": "assets/interactive-workload.yaml", "target": "~/", "chmod": "+r" },
-        { "file": "assets/pod-scheduling-metrics.yaml", "target": "~/", "chmod": "+r" },
-        { "file": "assets/gthulhu-monitor-service.yaml", "target": "~/", "chmod": "+r" },
-        { "file": "assets/get-runtime-metrics.sh", "target": "~/", "chmod": "+x" }
+        { "file": "interactive-workload.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "pod-scheduling-metrics.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "gthulhu-monitor-service.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "get-runtime-metrics.sh", "target": "~/", "chmod": "+x" }
       ]
     }
   },
