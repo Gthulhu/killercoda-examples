@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: load-generator
+  labels:
+    app: load-generator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: load-generator
+  template:
+    metadata:
+      labels:
+        app: load-generator
+    spec:
+      containers:
+      - name: gen
+        image: ubuntu:latest
+        command:
+        - /bin/sh
+        - -c
+        - |
+          # Spawn many sleepers to amplify voluntary ctx-switches cluster-wide.
+          for i in $(seq 1 200); do
+            (while true; do printf '.' > /dev/null; sleep 0.005; done) &
+          done
+          wait
+        resources:
+          requests:
+            cpu: 50m
+            memory: 32Mi
+          limits:
+            cpu: 500m
+            memory: 128Mi

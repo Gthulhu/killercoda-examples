@@ -1,0 +1,34 @@
+{
+  "title": "Gthulhu: Per-Pod Scheduling Metrics with eBPF",
+  "description": "Use PodSchedulingMetrics CRD to collect kernel-level scheduling metrics for a specific Pod.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      { "title": "Verify the cluster and install kube-prometheus-stack", "text": "step1.md" },
+      { "title": "Deploy Gthulhu via Helm", "text": "step2.md" },
+      { "title": "Run the interactive workload", "text": "step3.md" },
+      { "title": "Apply a PodSchedulingMetrics CR", "text": "step4.md" },
+      { "title": "Query metrics via REST API and Prometheus", "text": "step5.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    },
+    "assets": {
+      "host01": [
+        { "file": "assets/interactive-workload.yaml", "target": "/root/interactive-workload.yaml", "chmod": "+r" },
+        { "file": "assets/pod-scheduling-metrics.yaml", "target": "/root/pod-scheduling-metrics.yaml", "chmod": "+r" },
+        { "file": "assets/gthulhu-monitor-service.yaml", "target": "/root/gthulhu-monitor-service.yaml", "chmod": "+r" },
+        { "file": "assets/get-runtime-metrics.sh", "target": "/root/get-runtime-metrics.sh", "chmod": "+x" }
+      ]
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  },
+  "interface": {
+    "layout": "ide"
+  }
+}

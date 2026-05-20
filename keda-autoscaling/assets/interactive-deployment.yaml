@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: interactive-app
+  labels:
+    app: interactive-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: interactive-app
+      workload-type: interactive
+  template:
+    metadata:
+      labels:
+        app: interactive-app
+        workload-type: interactive
+    spec:
+      containers:
+      - name: worker
+        image: ubuntu:latest
+        command:
+        - /bin/sh
+        - -c
+        - |
+          while true; do
+            printf 'tick\n' > /dev/null
+            sleep 0.01
+          done
+        resources:
+          requests:
+            cpu: 50m
+            memory: 32Mi
+          limits:
+            cpu: 200m
+            memory: 64Mi

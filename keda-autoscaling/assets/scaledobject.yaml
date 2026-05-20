@@ -1,0 +1,24 @@
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: interactive-app-scaler
+  namespace: default
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: interactive-app
+  pollingInterval: 15
+  cooldownPeriod: 300
+  minReplicaCount: 1
+  maxReplicaCount: 5
+  triggers:
+  - type: prometheus
+    metadata:
+      serverAddress: http://kube-prometheus-stack-prometheus.monitoring.svc:9090
+      metricName: gthulhu_voluntary_ctx_switch_rate
+      query: |
+        sum(rate(gthulhu_pod_voluntary_ctx_switches_total{namespace="default",pod_name=~"interactive-app-.*"}[1m]))
+        /
+        max(kube_deployment_status_replicas{namespace="default",deployment="interactive-app"})
+      threshold: "50"

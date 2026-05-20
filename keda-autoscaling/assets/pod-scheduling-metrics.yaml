@@ -1,0 +1,21 @@
+apiVersion: gthulhu.io/v1alpha1
+kind: PodSchedulingMetrics
+metadata:
+  name: monitor-interactive-deploy
+  namespace: default
+spec:
+  labelSelectors:
+    - key: app
+      value: interactive-app
+  k8sNamespaces:
+    - default
+  commandRegex: ".*"
+  collectionIntervalSeconds: 5
+  enabled: true
+  metrics:
+    voluntaryCtxSwitches: true
+    involuntaryCtxSwitches: true
+    cpuTimeNs: true
+    waitTimeNs: false
+    runCount: false
+    cpuMigrations: false

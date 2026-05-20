@@ -1,0 +1,36 @@
+{
+  "title": "Gthulhu + KEDA: Autoscale on eBPF scheduling metrics",
+  "description": "Use Gthulhu pod scheduling metrics as a KEDA Prometheus trigger to autoscale a workload.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      { "title": "Install kube-prometheus-stack and KEDA", "text": "step1.md" },
+      { "title": "Deploy Gthulhu", "text": "step2.md" },
+      { "title": "Deploy the target Deployment", "text": "step3.md" },
+      { "title": "Enable metric collection for the Deployment", "text": "step4.md" },
+      { "title": "Create the KEDA ScaledObject", "text": "step5.md" },
+      { "title": "Generate load and watch the scale-out", "text": "step6.md" }
+    ],
+    "finish": {
+      "text": "finish.md"
+    },
+    "assets": {
+      "host01": [
+        { "file": "assets/interactive-deployment.yaml", "target": "/root/interactive-deployment.yaml", "chmod": "+r" },
+        { "file": "assets/pod-scheduling-metrics.yaml", "target": "/root/pod-scheduling-metrics.yaml", "chmod": "+r" },
+        { "file": "assets/gthulhu-monitor-service.yaml", "target": "/root/gthulhu-monitor-service.yaml", "chmod": "+r" },
+        { "file": "assets/scaledobject.yaml", "target": "/root/scaledobject.yaml", "chmod": "+r" },
+        { "file": "assets/load-generator.yaml", "target": "/root/load-generator.yaml", "chmod": "+r" }
+      ]
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  },
+  "interface": {
+    "layout": "ide"
+  }
+}
