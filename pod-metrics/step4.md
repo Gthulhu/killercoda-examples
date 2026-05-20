@@ -4,11 +4,11 @@ Now tell Gthulhu to start collecting per-Pod metrics for any Pod labelled
 `workload-type=interactive`.
 
 ```bash
-cat /root/pod-scheduling-metrics.yaml
+cat ~/pod-scheduling-metrics.yaml
 ```
 
 ```bash
-kubectl apply -f /root/pod-scheduling-metrics.yaml
+kubectl apply -f ~/pod-scheduling-metrics.yaml
 ```
 
 Check that the CR is `Active` and that it has matched our Pod:

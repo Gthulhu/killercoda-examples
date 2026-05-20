@@ -10,7 +10,7 @@ In another terminal (open via the `+` button), deploy a load generator that
 spawns extra interactive processes inside the cluster:
 
 ```bash
-kubectl apply -f /root/load-generator.yaml
+kubectl apply -f ~/load-generator.yaml
 ```
 
 Within ~2-3 polling intervals KEDA's HPA should bump replicas up from `1`
@@ -23,7 +23,7 @@ kubectl describe hpa keda-hpa-interactive-app-scaler | tail -30
 When you're ready to test scale-down:
 
 ```bash
-kubectl delete -f /root/load-generator.yaml
+kubectl delete -f ~/load-generator.yaml
 ```
 
 After the `cooldownPeriod` (5 minutes in our spec), replicas should return to 1.

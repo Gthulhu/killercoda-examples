@@ -1,11 +1,11 @@
 ## Step 3: Deploy the target Deployment
 
 ```bash
-cat /root/interactive-deployment.yaml
+cat ~/interactive-deployment.yaml
 ```
 
 ```bash
-kubectl apply -f /root/interactive-deployment.yaml
+kubectl apply -f ~/interactive-deployment.yaml
 ```
 
 ```bash

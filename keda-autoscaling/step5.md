@@ -1,11 +1,11 @@
 ## Step 5: Create the KEDA ScaledObject
 
 ```bash
-cat /root/scaledobject.yaml
+cat ~/scaledobject.yaml
 ```
 
 ```bash
-kubectl apply -f /root/scaledobject.yaml
+kubectl apply -f ~/scaledobject.yaml
 ```
 
 Verify KEDA has registered an HPA on our Deployment:

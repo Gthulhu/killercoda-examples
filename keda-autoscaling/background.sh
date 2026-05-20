@@ -9,8 +9,8 @@ helm repo add prometheus-community https://prometheus-community.github.io/helm-c
 helm repo add kedacore https://kedacore.github.io/charts >/dev/null 2>&1 || true
 helm repo update >/dev/null 2>&1 || true
 
-if [ ! -d /root/Gthulhu ]; then
-  git clone --depth 1 https://github.com/Gthulhu/Gthulhu.git /root/Gthulhu >/dev/null 2>&1 || true
+if [ ! -d ~/Gthulhu ]; then
+  git clone --depth 1 https://github.com/Gthulhu/Gthulhu.git ~/Gthulhu >/dev/null 2>&1 || true
 fi
 
 echo "background.sh: done" >> /tmp/bg.log

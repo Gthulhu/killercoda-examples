@@ -19,11 +19,11 @@
     },
     "assets": {
       "host01": [
-        { "file": "assets/interactive-deployment.yaml", "target": "/root", "chmod": "+r" },
-        { "file": "assets/pod-scheduling-metrics.yaml", "target": "/root", "chmod": "+r" },
-        { "file": "assets/gthulhu-monitor-service.yaml", "target": "/root", "chmod": "+r" },
-        { "file": "assets/scaledobject.yaml", "target": "/root", "chmod": "+r" },
-        { "file": "assets/load-generator.yaml", "target": "/root", "chmod": "+r" }
+        { "file": "assets/interactive-deployment.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "assets/pod-scheduling-metrics.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "assets/gthulhu-monitor-service.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "assets/scaledobject.yaml", "target": "~/", "chmod": "+r" },
+        { "file": "assets/load-generator.yaml", "target": "~/", "chmod": "+r" }
       ]
     }
   },

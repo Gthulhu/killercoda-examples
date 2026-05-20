@@ -1,12 +1,12 @@
 ## Step 2: Deploy Gthulhu via Helm
 
 The Gthulhu chart lives in the main `Gthulhu` repository under `chart/gthulhu`.
-The `background.sh` already cloned it to `/root/Gthulhu`.
+The `background.sh` already cloned it to `~/Gthulhu`.
 
 Install Gthulhu (scheduler DaemonSet, manager, sidecar API, monitor):
 
 ```bash
-cd /root/Gthulhu/chart/gthulhu
+cd ~/Gthulhu/chart/gthulhu
 ```
 
 ```bash
@@ -23,7 +23,7 @@ Expose the scheduler's monitor port through a dedicated service. This gives
 Prometheus a stable target for `gthulhu_pod_*` metrics.
 
 ```bash
-kubectl apply -f /root/gthulhu-monitor-service.yaml
+kubectl apply -f ~/gthulhu-monitor-service.yaml
 ```
 
 Wait for the manager to become Ready. The scheduler pod may restart if the lab

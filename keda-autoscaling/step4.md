@@ -1,7 +1,7 @@
 ## Step 4: Enable metric collection for the Deployment
 
 ```bash
-kubectl apply -f /root/pod-scheduling-metrics.yaml
+kubectl apply -f ~/pod-scheduling-metrics.yaml
 ```
 
 ```bash

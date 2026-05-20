@@ -1,7 +1,7 @@
 ## Step 2: Deploy Gthulhu
 
 ```bash
-cd /root/Gthulhu/chart/gthulhu
+cd ~/Gthulhu/chart/gthulhu
 ```
 
 ```bash
@@ -15,7 +15,7 @@ helm install gthulhu . \
 ```
 
 ```bash
-kubectl apply -f /root/gthulhu-monitor-service.yaml
+kubectl apply -f ~/gthulhu-monitor-service.yaml
 ```
 
 ```bash

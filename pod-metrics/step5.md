@@ -16,7 +16,7 @@ sleep 3
 Run the helper script to fetch a JWT and call `/pod-scheduling-metrics/runtime`:
 
 ```bash
-bash /root/get-runtime-metrics.sh
+bash ~/get-runtime-metrics.sh
 ```
 
 You should see a JSON entry for `test-interactive-pod` containing
