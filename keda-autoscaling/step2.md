@@ -11,8 +11,7 @@ helm install gthulhu . \
   --set manager.image.tag=develop \
   --set monitoring.enabled=true \
   --set monitoring.serviceMonitor.enabled=true \
-  --set monitoring.serviceMonitor.labels.release=kube-prometheus-stack \
-  --set scheduler.scheduling.enabled=false
+  --set monitoring.serviceMonitor.labels.release=kube-prometheus-stack
 ```
 
 ```bash
